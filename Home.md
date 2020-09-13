@@ -7,7 +7,7 @@
 - css里自带注释
 # 使用
 ## createWindow(html,title,w,h,x,y)
-### 创建一个窗口
+### 创建一个窗口，返回window对象
 - html:超文本内容
 - title:标题
 - w:宽度 ```可省略```
@@ -69,4 +69,15 @@ addmoves()
 ```javascript
 webkit("#","新建系统")
 ```
-
+## Windows对象
+- 对象.eleid 窗口id
+- 对象.hwn 句柄
+- 对象.upboardid 顶栏id
+- 对象.changeTitle(text) 改标题
+- 对象.write(html) 写窗口
+- 对象.hide() 隐藏窗口
+- 对象.show() 显示窗口
+- 对象.biggest() 最大化
+- 对象.middle() 平常化
+- 对象.delete() 删掉窗口
+- 对象.smallest() 最小化
